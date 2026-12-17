@@ -1,49 +1,48 @@
+
 # AI-assisted Course Doubt Forum
 
-**Software Engineering Lab | Project No. 12 | Experiment 2: Work Breakdown Structure (WBS)**
+## Experiment 2: Work Breakdown Structure (WBS)
 
-An educational discussion platform inspired by Coursera, designed to support student questions, AI-assisted answers, and faculty or teaching assistant moderation before AI answers are published.
+### 1. Geographic-based WBS
 
-## Work Breakdown Structure
+Organizes work packages between the Vellore and Chennai teams.
 
-The following four WBS views represent the same project scope from different perspectives.
+![Geographic-based WBS](./geographic-based-wbs.jpg)
 
-## 1. Geographic-based WBS
+[View editable Draw.io source](./geographic-based-wbs.drawio)
 
-Organizes work packages by the Vellore and Chennai teams.
+---
 
-![Geographic-based WBS](images/geographic-based-wbs.jpg)
-
-[View editable Draw.io source](geographic-based-wbs.drawio)
-
-## 2. Process-based WBS
+### 2. Process-based WBS
 
 Organizes work packages by software development lifecycle activities.
 
-![Process-based WBS](images/process-based-wbs.jpg)
+![Process-based WBS](./process-based-wbs.jpg)
 
-[View editable Draw.io source](process-based-wbs.drawio)
+[View editable Draw.io source](./process-based-wbs.drawio)
 
-## 3. Product-based WBS
+---
+
+### 3. Product-based WBS
 
 Decomposes the project into seven major deliverables and 21 work packages.
 
-![Product-based WBS](images/product-based-wbs.jpg)
+![Product-based WBS](./product-based-wbs.jpg)
 
-[View editable Draw.io source](product-based-wbs.drawio)
+[View editable Draw.io source](./product-based-wbs.drawio)
 
-## 4. Role-based WBS
+---
 
-Organizes work packages by accountable team roles: Product Owner, Architect, Quality Lead, and Scrum Master & Repository Owner.
+### 4. Role-based WBS
 
-![Role-based WBS](images/role-based-wbs.jpg)
+Organizes work packages according to team roles and responsibilities.
 
-[View editable Draw.io source](role-based-wbs.drawio)
+![Role-based WBS](./role-based-wbs.jpg)
 
-## Development approach
+[View editable Draw.io source](./role-based-wbs.drawio)
 
-Scrum (Agile), supplemented by risk-analysis practices for AI integration and answer moderation.
+---
 
-## Tools
+## WBS Dictionary
 
-Draw.io, GitHub and Markdown.
+[View WBS Dictionary](./wbs-dictionary.md)
